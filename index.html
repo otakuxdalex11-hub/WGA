@@ -1,0 +1,201 @@
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="W.G.A. World Group Agency: soporte técnico, mantenimiento y reparación de computadoras.">
+<title>W.G.A. | Soporte técnico profesional</title>
+<style>
+:root{--wine:#85002f;--wine2:#b10b50;--ink:#20202a;--muted:#686875;--paper:#f7f6f8;--line:#e9e5ea;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;font-family:Inter,Arial,Helvetica,sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+a{color:inherit}button{font:inherit}
+.welcome{position:fixed;inset:0;z-index:20;display:grid;place-items:center;text-align:center;padding:24px;background:radial-gradient(circle at 75% 20%,#bd245e 0,transparent 30%),linear-gradient(135deg,#260014,#76002c 60%,#a30a49);color:white;transition:opacity .65s,visibility .65s}
+.welcome.hide{opacity:0;visibility:hidden;pointer-events:none}
+.welcome-inner{max-width:760px;animation:rise .8s ease both}
+.spark{font-size:clamp(2.4rem,7vw,5.4rem);font-weight:900;line-height:1.08;letter-spacing:-2px;margin:12px 0}
+.welcome p{font-size:clamp(1rem,2vw,1.25rem);color:#f6dce7;margin:18px auto 28px}
+.welcome-brand{font-size:1rem;letter-spacing:5px;font-weight:800;color:#ffd4e4}
+.enter{border:0;border-radius:40px;background:white;color:var(--wine);font-weight:900;padding:15px 32px;cursor:pointer;box-shadow:0 10px 28px #14000c55;transition:.2s}
+.enter:hover{transform:translateY(-3px);background:#ffeaf2}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+.topline{background:#280015;color:#f7eaf0;text-align:right;padding:7px max(5%,calc((100% - 1160px)/2));font-size:.82rem;letter-spacing:.3px}
+header{position:sticky;top:0;z-index:10;background:#ffffffed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{max-width:1160px;margin:auto;padding:13px 22px;display:flex;align-items:center;justify-content:space-between;gap:22px}
+.brand{font-weight:950;color:var(--wine);font-size:1.65rem;line-height:1}
+.brand small{display:block;color:#3a3942;font-size:.59rem;letter-spacing:1.55px;margin-top:5px}
+.links{display:flex;align-items:center;gap:22px}
+.links a{text-decoration:none;font-size:.91rem;font-weight:750;color:#383641}
+.links a:hover{color:var(--wine2)}
+.links .nav-cta{background:var(--wine);color:white;padding:10px 17px;border-radius:24px}
+.menu-btn{display:none;border:1px solid var(--line);background:white;color:var(--wine);padding:8px 12px;border-radius:10px;font-weight:800}
+.hero{background:linear-gradient(115deg,#fff 0%,#f6f3f6 58%,#eadce4 100%);overflow:hidden}
+.hero-in{max-width:1160px;margin:auto;padding:76px 22px 82px;display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.kicker{color:var(--wine2);font-size:.78rem;font-weight:900;letter-spacing:2.1px;text-transform:uppercase}
+h1{font-size:clamp(2.65rem,5vw,4.65rem);line-height:1.02;letter-spacing:-2.6px;margin:15px 0 22px}
+h1 span,.accent{color:var(--wine)}
+.lead{max-width:570px;color:var(--muted);font-size:1.12rem}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;padding:13px 21px;border-radius:30px;font-weight:850;transition:.2s}
+.btn-primary{background:var(--wine);color:white;box-shadow:0 8px 20px #85002f30}
+.btn-primary:hover{background:var(--wine2);transform:translateY(-2px)}
+.btn-outline{border:1.7px solid var(--wine);color:var(--wine)}
+.hero-panel{border-radius:25px;padding:30px;background:linear-gradient(145deg,#760029,#a7074a);color:white;box-shadow:0 22px 55px #42001e30;position:relative;overflow:hidden}
+.hero-panel:after{content:"";position:absolute;width:230px;height:230px;border:1px solid #ffffff36;border-radius:50%;right:-65px;top:-75px;box-shadow:0 0 0 25px #ffffff0c,0 0 0 55px #ffffff09}
+.panel-mark{font-size:2.6rem;margin-bottom:12px}
+.hero-panel h2{font-size:1.65rem;margin:0 0 8px;position:relative;z-index:1}
+.hero-panel p{color:#f5dce7;margin:0;position:relative;z-index:1}
+.panel-points{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:25px;position:relative;z-index:1}
+.panel-points span{background:#ffffff18;border:1px solid #ffffff25;border-radius:12px;padding:10px;font-size:.88rem;font-weight:700}
+section{padding:76px 22px}
+.wrap{max-width:1100px;margin:auto}
+.head{text-align:center;max-width:720px;margin:0 auto 38px}
+.head h2{font-size:clamp(2rem,3.5vw,2.85rem);line-height:1.12;margin:10px 0}
+.head p{color:var(--muted);margin:0}
+.service-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.service{border:1px solid var(--line);border-radius:20px;overflow:hidden;background:white;box-shadow:0 10px 30px #2c00120b;transition:transform .22s,box-shadow .22s}
+.service:hover{transform:translateY(-5px);box-shadow:0 18px 36px #2c00121a}
+.service img{width:100%;height:255px;object-fit:cover;display:block;background:#eee}.service-gallery{display:grid;grid-template-columns:1fr 1fr;gap:4px;background:#eee}.service-gallery img{height:225px}
+.service-body{padding:23px}
+.service-tag{font-size:.73rem;letter-spacing:1.3px;text-transform:uppercase;color:var(--wine2);font-weight:900}
+.service h3{font-size:1.35rem;margin:5px 0 8px}
+.service p{margin:0;color:var(--muted)}
+.service a{display:inline-block;margin-top:15px;color:var(--wine);font-weight:850;text-decoration:none}
+.service a:hover{text-decoration:underline}
+.soft{background:var(--paper)}
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.why{background:white;border:1px solid var(--line);border-radius:17px;padding:25px;text-align:center}
+.why-icon{width:52px;height:52px;border-radius:15px;background:#f7e8ef;color:var(--wine);display:grid;place-items:center;font-size:1.5rem;margin:0 auto 12px}
+.why h3{margin:0 0 6px}.why p{margin:0;color:var(--muted);font-size:.95rem}
+.contact{background:linear-gradient(120deg,#640023,#a70649);color:white;text-align:center}
+.contact .head p{color:#f2dce6}
+.contact .kicker{color:#ffd2e3}
+.contact-actions{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:25px}
+.contact .btn-primary{background:white;color:var(--wine);box-shadow:none}
+.contact .btn-outline{border-color:#ffffffa8;color:white}
+.email{margin-top:22px;color:#f8dce8}
+footer{background:#240012;color:#f5eaf0;text-align:center;padding:24px 18px;font-size:.9rem}
+footer strong{color:white}
+@media(max-width:780px){
+ .nav{flex-wrap:wrap}.menu-btn{display:block}.links{display:none;width:100%;padding:8px 0 12px;flex-direction:column;align-items:stretch;gap:0}
+ .links.open{display:flex}.links a{padding:12px 4px;border-top:1px solid var(--line)}.links .nav-cta{margin-top:8px;text-align:center}
+ .hero-in{grid-template-columns:1fr;padding-top:55px;gap:32px}.hero-panel{max-width:600px}
+ .why-grid{grid-template-columns:1fr}
+}
+@media(max-width:560px){.service-grid{grid-template-columns:1fr}.service img{height:230px}.service-gallery img{height:180px}section{padding:58px 17px}.hero-in{padding-left:18px;padding-right:18px}.panel-points{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<div class="welcome" id="welcome">
+  <div class="welcome-inner">
+    <div class="welcome-brand">W.G.A. · WORLD GROUP AGENCY</div>
+    <div class="spark">✨ Sean,<br>¡Bienvenidos! ✨</div>
+    <p>Tu equipo merece atención profesional.<br>Estamos aquí para ayudarte con tus soluciones tecnológicas.</p>
+    <button class="enter" id="enterButton" type="button">ENTRAR A LA PÁGINA&nbsp; →</button>
+  </div>
+</div>
+
+<div class="topline">Innovación, calidad y compromiso · Servicio técnico de computadoras</div>
+<header>
+  <nav class="nav">
+    <a class="brand" href="#inicio" style="text-decoration:none">W.G.A.<small>WORLD GROUP AGENCY</small></a>
+    <button class="menu-btn" onclick="toggleMenu()" aria-label="Abrir menú">☰ Menú</button>
+    <div class="links" id="navLinks">
+      <a href="#index">Inicio</a>
+      <a href="#servicios">Servicios⌄</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#contacto">Contáctanos</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+ <div class="hero-in">
+  <div>
+   <div class="kicker">Soporte técnico especializado</div>
+   <h1>La solución que tu computadora <span>necesita.</span></h1>
+   <p class="lead">En W.G.A. trabajamos para recuperar el rendimiento y la seguridad de tus equipos. Atención responsable, soluciones claras y compromiso en cada servicio.</p>
+   <div class="btns"><a class="btn btn-primary" href="#servicios">Explorar servicios&nbsp; →</a><a class="btn btn-outline" href="#contacto">Solicitar atención</a></div>
+  </div>
+  <div class="hero-panel">
+   <div class="panel-mark">⌘</div>
+   <h2>W.G.A. WORLD GROUP AGENCY</h2>
+   <p>Innovación, calidad y compromiso en mantenimiento y reparación de computadoras.</p>
+   <div class="panel-points"><span>✓ Diagnóstico técnico</span><span>✓ Soluciones confiables</span><span>✓ Atención personalizada</span><span>✓ Precios accesibles</span></div>
+  </div>
+ </div>
+</section>
+
+<section id="servicios">
+ <div class="wrap">
+  <div class="head"><div class="kicker">Lo que hacemos</div><h2>Servicios <span class="accent">técnicos</span></h2><p>Selecciona el servicio que necesitas y conoce cómo podemos ayudarte.</p></div>
+  <div class="service-grid">
+   <article class="service">
+    <div class="service-gallery">
+     <img src="pieza.jfif" alt="Primera fotografía de trabajo técnico dentro de una computadora">
+     <img src="mantenimiento.jfif" alt="Segunda fotografía de un técnico trabajando dentro de una computadora">
+    </div>
+    <div class="service-body"><div class="service-tag">Servicio 01</div><h3>Cambio de piezas</h3><p>Revisión y reemplazo de componentes internos que presenten fallas o desgaste, buscando recuperar el funcionamiento adecuado del equipo.</p><a href="#contacto">Consultar este servicio →</a></div>
+   </article>
+   <article class="service">
+    <img src="sistema.jfif" alt="Computadora portátil durante un proceso de reinstalación de sistema">
+    <div class="service-body"><div class="service-tag">Servicio 03</div><h3>Reinstalación de sistema operativo</h3><p>Instalación y configuración del sistema operativo Windows para ayudar a solucionar errores de software y recuperar el funcionamiento del equipo.</p><a href="#contacto">Consultar este servicio →</a></div>
+   </article>
+
+   <article class="service">
+    <img src="virus.jfif" alt="Ilustración de alertas de amenazas informáticas en una computadora">
+    <div class="service-body"><div class="service-tag">Servicio 04</div><h3>Eliminación de virus</h3><p>Revisión del sistema para detectar y eliminar programas maliciosos que puedan afectar la seguridad o el rendimiento de tu computadora.</p><a href="#contacto">Consultar este servicio →</a></div>
+   </article>
+   <article class="service">
+    <img src="antivirus.jfif" alt="Instalación de antivirus en una computadora portátil">
+    <div class="service-body"><div class="service-tag">Servicio 05</div><h3>Instalación de antivirus</h3><p>Instalación y configuración de herramientas antivirus para reforzar la protección del equipo frente a amenazas digitales.</p><a href="#contacto">Consultar este servicio →</a></div>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section class="soft" id="nosotros">
+ <div class="wrap">
+  <div class="head"><div class="kicker">Conócenos</div><h2>Comprometidos con el buen funcionamiento de tu equipo</h2><p>En W.G.A. creemos que un buen servicio técnico comienza escuchando al cliente y explicando cada solución con claridad.</p></div>
+  <div class="why-grid">
+   <article class="why"><div class="why-icon">✓</div><h3>Calidad y cuidado</h3><p>Atención cuidadosa durante la revisión y el mantenimiento de los equipos.</p></article>
+   <article class="why"><div class="why-icon">◷</div><h3>Atención oportuna</h3><p>Buscamos brindarte orientación y soluciones en el menor tiempo posible.</p></article>
+   <article class="why"><div class="why-icon">◇</div><h3>Precios accesibles</h3><p>Consulta el costo según el diagnóstico y el servicio que necesites.</p></article>
+  </div>
+ </div>
+</section>
+
+<section class="contact" id="contacto">
+ <div class="wrap">
+  <div class="head"><div class="kicker">Estamos para ayudarte</div>
+<h2>¿Tu computadora presenta algún problema?</h2>
+<p>Contáctanos y cuéntanos qué sucede con tu equipo. Te orientaremos sobre el servicio que necesitas.</p></div>
+
+  <div class="contact-actions">
+   <a class="btn btn-primary" href="mailto:info@ReparacionComputadorasHouston.com?subject=Solicitud%20de%20servicio%20t%C3%A9cnico&body=Hola%2C%20necesito%20informaci%C3%B3n%20sobre%20un%20servicio%20t%C3%A9cnico.">Enviar correo&nbsp; ✉</a>
+   <a class="btn btn-outline" href="mailto:info@ReparacionComputadorasHouston.com">Escribir a W.G.A.</a>
+   <a class="btn btn-outline" href="tel:0981163970">Llamar: 098 116 3970</a>
+   <a class="btn btn-outline" href="https://wa.me/593981163970" target="_blank" rel="noopener">WhatsApp</a>
+  </div>
+  <div class="email">✉ &nbsp;info@ReparacionComputadorasHouston.com</div>
+  <div class="email">☎ &nbsp;<a href="tel:0981163970" style="color:inherit;text-decoration:none">098 116 3970</a></div>
+ </div>
+</section>
+</main>
+<footer>© 2026 <strong>W.G.A. WORLD GROUP AGENCY</strong> · Innovación, calidad y compromiso</footer>
+<script>
+function enterSite(){
+  const welcome = document.getElementById('welcome');
+  if (!welcome) return;
+  welcome.classList.add('hide');
+  window.setTimeout(() => { welcome.style.display = 'none'; }, 700);
+}
+document.addEventListener('DOMContentLoaded', () => {
+  const enterButton = document.getElementById('enterButton');
+  if (enterButton) enterButton.addEventListener('click', enterSite);
+});
+function toggleMenu(){document.getElementById('navLinks').classList.toggle('open');}
+function closeMenu(){document.getElementById('navLinks').classList.remove('open');}
+</script>
+</body>
+</html>
